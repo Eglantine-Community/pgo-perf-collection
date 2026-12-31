@@ -24,6 +24,8 @@ The revision in the filename identifies the emulator source used to record the p
 
 Use `profiles/<PROGRAM_ID>/scenes/<scene>/clang-<version>-<source-sha>[-<variant>].profdata`. Use lowercase, hyphen-separated scene names and at least ten characters of the source commit. Add a distinct variant when needed to preserve existing recordings.
 
+For one recording that covers several scenes in the same game, put it in `scenes/mixed/` and name the scenes in the variant. For example, use `clang-23.1.8-540bfd38c4-hyrule-field-kakariko-village-radv.profdata`. Keep each recording in one place.
+
 Merge only compatible training runs. Use matching LLVM tools and check the finished file before uploading.
 
 ```sh
